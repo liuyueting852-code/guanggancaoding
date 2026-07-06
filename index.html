@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>自然源溯光甘草定免洗光感面膜 · 主播手册</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0e1712;--bg2:#162720;--bg3:#1e352b;
+  --gold:#b8925a;--gold-l:#d9b787;
+  --text:#eef2ea;--mid:#a9bcac;--dim:#6f8577;--white:#f5f7f0;
+  --div:rgba(184,146,90,0.18);--pad:18px;
+  --red:#c96a5c;--red-bg:rgba(201,106,92,.08);--red-div:rgba(201,106,92,.3);
+}
+body{background:var(--bg);font-family:-apple-system,"PingFang SC","Noto Sans SC",sans-serif;color:var(--text);font-size:15px;line-height:1.75;padding-bottom:60px}
+nav{position:sticky;top:0;z-index:99;background:var(--bg);border-bottom:1px solid var(--div);display:flex;align-items:center;justify-content:space-between;padding:0 var(--pad);height:48px}
+.nav-brand{font-size:12px;color:var(--gold);letter-spacing:.1em}
+.nav-links{display:flex;list-style:none;padding:0;margin:0;overflow-x:auto;scrollbar-width:none}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{font-size:11px;color:var(--dim);text-decoration:none;padding:6px 10px;white-space:nowrap}
+.nav-links a:hover{color:var(--gold)}
+#prog{position:fixed;top:48px;left:0;height:2px;background:var(--gold);width:0;z-index:98}
+
+.hero{padding:44px var(--pad) 36px;border-bottom:1px solid var(--div)}
+.eyebrow{font-size:11px;letter-spacing:.22em;color:var(--gold);text-transform:uppercase;margin-bottom:12px}
+.hero h1{font-size:25px;font-weight:700;color:var(--white);line-height:1.3;margin:0 0 6px}
+.hero h1 em{color:var(--gold);font-style:normal}
+.hero-sub{font-size:13px;color:var(--dim);margin-bottom:24px}
+.gold-rule{width:32px;height:2px;background:var(--gold);margin-bottom:20px}
+.hero-intro{font-size:15px;color:var(--mid);line-height:1.9;margin-bottom:22px}
+.hero-intro strong{color:var(--white)}
+.result-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px}
+.rc{background:var(--bg2);border:1px solid var(--div);border-radius:10px;padding:13px;display:flex;align-items:center;gap:10px}
+.ri{width:32px;height:32px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0}
+.rt{font-size:13px;color:var(--white);font-weight:500}
+.rs{font-size:10px;color:var(--dim)}
+.fb-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.fb-chip{font-size:12px;color:var(--gold-l);background:rgba(184,146,90,.1);border:1px solid var(--div);padding:6px 13px;border-radius:20px;font-weight:600}
+
+.sec{padding:36px var(--pad) 0;border-top:1px solid var(--div)}
+.sec-eye{font-size:11px;letter-spacing:.22em;color:var(--gold);text-transform:uppercase;margin-bottom:10px}
+.sec-title{font-size:22px;font-weight:700;color:var(--white);line-height:1.3;margin:0 0 18px}
+.sec-desc{font-size:14px;color:var(--mid);line-height:1.85;margin-bottom:26px}
+.sec-end{height:36px}
+
+/* 检测数据卡 */
+.data-card{background:rgba(184,146,90,.07);border:1px solid rgba(184,146,90,.25);border-radius:14px;padding:22px 18px;margin-bottom:20px}
+.data-eye{font-size:10px;letter-spacing:.16em;color:var(--gold);text-transform:uppercase;margin-bottom:14px}
+.data-title{font-size:16px;font-weight:700;color:var(--white);margin-bottom:6px}
+.data-src{font-size:11px;color:var(--dim);margin-bottom:18px}
+.data-bars{display:flex;flex-direction:column;gap:10px;margin-bottom:16px}
+.db-row{display:flex;align-items:center;gap:10px}
+.db-lbl{font-size:12px;color:var(--mid);width:60px;flex-shrink:0;text-align:right}
+.db-bar-wrap{flex:1;height:8px;background:var(--bg3);border-radius:4px;overflow:hidden}
+.db-bar-fill{height:100%;border-radius:4px;background:var(--gold)}
+.db-val{font-size:14px;font-weight:700;color:var(--gold-l);min-width:40px}
+.db-sig{font-size:10px;color:#7ec99a;margin-left:2px}
+.data-note{font-size:11px;color:var(--dim);line-height:1.65;padding:10px 12px;background:var(--bg2);border-radius:8px}
+.data-note strong{color:var(--mid)}
+.data-mini-list{display:flex;flex-direction:column;gap:8px;margin-bottom:16px}
+.dm-row{display:flex;justify-content:space-between;align-items:center;background:var(--bg3);border-radius:8px;padding:9px 12px}
+.dm-l{font-size:12px;color:var(--mid)}
+.dm-v{font-size:12px;font-weight:700;color:var(--gold-l)}
+
+/* 提示卡（怎么讲） */
+.tip-card{background:var(--bg2);border:1px solid var(--bg3);border-radius:12px;padding:16px;margin-bottom:20px;display:flex;gap:14px;align-items:flex-start}
+.tip-icon{font-size:28px;flex-shrink:0}
+.tip-title{font-size:14px;color:var(--white);font-weight:600;margin-bottom:5px}
+.tip-desc{font-size:13px;color:var(--mid);line-height:1.7}
+.tip-line{font-size:12px;color:var(--gold);margin-top:6px;border-left:2px solid var(--gold);padding-left:8px}
+
+/* 合规警示卡 */
+.warn-card{background:var(--red-bg);border:1px solid var(--red-div);border-radius:12px;padding:16px;margin-bottom:20px;display:flex;gap:14px;align-items:flex-start}
+.warn-icon{font-size:26px;flex-shrink:0}
+.warn-title{font-size:14px;color:var(--white);font-weight:600;margin-bottom:5px}
+.warn-desc{font-size:13px;color:var(--mid);line-height:1.7}
+.warn-desc .no{color:var(--red);font-weight:700;text-decoration:line-through}
+.warn-desc .yes{color:#7ec99a;font-weight:700}
+.warn-line{font-size:12px;color:var(--red);margin-top:6px;border-left:2px solid var(--red);padding-left:8px}
+
+.step-wrap{display:flex;flex-direction:column}
+.step{display:flex;gap:16px;position:relative;padding-bottom:28px}
+.step:not(:last-child)::after{content:"";position:absolute;left:16px;top:36px;bottom:0;width:1px;background:var(--div)}
+.snum{width:34px;height:34px;border-radius:50%;border:1px solid var(--gold);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--gold)}
+.sr{flex:1;padding-top:4px}
+.stitle{font-size:17px;font-weight:600;color:var(--white);margin-bottom:12px}
+.grasp{background:var(--bg2);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;padding:12px 14px;margin-bottom:14px}
+.grasp-lbl{font-size:10px;letter-spacing:.14em;color:var(--gold);text-transform:uppercase;margin-bottom:6px}
+.grasp p{font-size:13px;color:var(--mid);line-height:1.8;margin:0}
+.ilist{display:flex;flex-direction:column;gap:7px;margin-bottom:12px}
+.ii{background:var(--bg3);border-radius:7px;padding:11px 13px}
+.in{font-size:13px;color:var(--gold-l);font-weight:500;margin-bottom:3px}
+.id{font-size:12px;color:var(--dim);line-height:1.6}
+.solves{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.st{font-size:11px;background:rgba(74,140,92,.1);border:1px solid rgba(74,140,92,.3);color:#7ec99a;padding:3px 10px;border-radius:20px}
+.ftag{display:inline-flex;align-items:center;gap:6px;background:rgba(184,146,90,.08);border:1px solid rgba(184,146,90,.22);border-radius:5px;padding:5px 9px;margin-top:8px}
+.fl{font-size:11px;color:var(--gold)}
+.fn{font-size:10px;color:var(--dim)}
+.sum-card{background:rgba(184,146,90,.07);border:1px solid rgba(184,146,90,.22);border-radius:10px;padding:18px 16px;margin:8px 0 36px}
+.sum-card .sl{font-size:10px;letter-spacing:.14em;color:var(--gold);text-transform:uppercase;margin-bottom:8px}
+.sum-card .sm{font-size:17px;font-weight:600;color:var(--white);margin-bottom:4px}
+.sum-card .ss{font-size:12px;color:var(--dim)}
+
+.star-grid{display:flex;flex-direction:column;gap:8px;margin-bottom:20px}
+.sg{background:var(--bg3);border-radius:10px;padding:13px;display:flex;gap:12px}
+.sg-tag{font-size:10px;color:var(--gold);border:1px solid rgba(184,146,90,.3);border-radius:4px;padding:2px 7px;white-space:nowrap;flex-shrink:0;height:fit-content;margin-top:2px}
+.sg-name{font-size:13px;color:var(--gold-l);font-weight:600;margin-bottom:3px}
+.sg-desc{font-size:12px;color:var(--mid);line-height:1.6}
+.sg-talk{font-size:11px;color:var(--dim);border-left:2px solid rgba(184,146,90,.3);padding-left:8px;margin-top:6px;line-height:1.6;font-style:italic}
+
+/* 搭配体系 */
+.combo-cards{display:flex;flex-direction:column;gap:8px;margin-bottom:20px}
+.combo{background:var(--bg2);border-radius:10px;padding:14px 16px}
+.combo-title{font-size:13px;color:var(--white);font-weight:600;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.combo-steps{display:flex;flex-direction:column;gap:5px}
+.combo-step{font-size:12px;color:var(--mid);display:flex;gap:8px;align-items:flex-start;line-height:1.5}
+.cs-num{font-size:10px;color:var(--gold);background:rgba(184,146,90,.12);border-radius:3px;padding:1px 6px;flex-shrink:0;margin-top:2px}
+.combo-why{font-size:11px;color:var(--dim);border-left:2px solid var(--gold-l);padding-left:8px;margin-top:8px;line-height:1.6}
+
+.scene-cards{display:flex;flex-direction:column;gap:14px;margin-bottom:36px}
+.scene-card{background:var(--bg2);border-radius:12px;overflow:hidden;border:1px solid var(--bg3)}
+.sch{display:flex;align-items:center;gap:12px;padding:16px;cursor:pointer;user-select:none}
+.sch:hover{background:var(--bg3)}
+.sem{font-size:22px;flex-shrink:0}
+.sct{font-size:14px;color:var(--white);font-weight:500}
+.scs{font-size:11px;color:var(--dim);margin-top:2px}
+.stog{margin-left:auto;color:var(--gold);font-size:16px;flex-shrink:0;transition:transform .3s}
+.stog.open{transform:rotate(45deg)}
+.scb{display:none;padding:0 16px 18px}
+.scb.open{display:block}
+.drows{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.dr{display:flex;justify-content:space-between;align-items:center;background:var(--bg3);border-radius:7px;padding:10px 13px}
+.dl{font-size:13px;color:var(--mid)}
+.dn{font-size:13px;font-weight:700;color:var(--gold)}
+.dsrc{font-size:10px;color:var(--dim);margin-bottom:12px}
+.sscr{background:rgba(184,146,90,.06);border:1px solid rgba(184,146,90,.15);border-radius:8px;padding:13px 14px}
+.ssd{font-size:13px;color:var(--text);line-height:1.8;margin-bottom:10px}
+.sst{font-size:12px;color:var(--dim);border-left:2px solid var(--gold);padding-left:9px;line-height:1.6}
+
+.script-cards{display:flex;flex-direction:column;gap:12px;margin-bottom:36px}
+.script-card{background:var(--bg2);border-radius:12px;overflow:hidden;border:1px solid var(--bg3)}
+.scrh{display:flex;align-items:center;justify-content:space-between;padding:15px 16px;cursor:pointer;user-select:none}
+.scrh:hover{background:var(--bg3)}
+.scrhl{display:flex;align-items:center;gap:11px}
+.scrn{font-size:22px;color:var(--gold);opacity:.3;font-weight:700;min-width:28px;line-height:1}
+.scrht{font-size:14px;color:var(--white);font-weight:500}
+.scrhs{font-size:11px;color:var(--dim);margin-top:2px}
+.tog{width:20px;height:20px;border-radius:50%;border:1px solid var(--div);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:13px;transition:transform .3s;flex-shrink:0}
+.tog.open{transform:rotate(45deg)}
+.scrb{display:none;padding:0 16px 16px}
+.scrb.open{display:block}
+.scrbox{background:var(--bg3);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;padding:14px;font-size:14px;color:var(--mid);line-height:2}
+.scrbox strong{color:var(--white)}
+
+.psc{background:var(--bg2);border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:16px;margin-bottom:10px}
+.pscl{font-size:13px;color:var(--white);font-weight:500;margin-bottom:6px}
+.psc p{font-size:13px;color:var(--mid);line-height:1.8;margin:0}
+.psc strong{color:var(--white)}
+.hbc{background:var(--bg2);border-radius:10px;padding:18px;margin-bottom:12px}
+.hbcl{font-size:10px;letter-spacing:.16em;color:var(--gold);text-transform:uppercase;margin-bottom:10px}
+.hbc p{font-size:14px;color:var(--mid);line-height:1.9;margin:0}
+.hbc strong{color:var(--white)}
+
+.faq-list{display:flex;flex-direction:column;gap:8px;margin-bottom:36px}
+.faq-item{background:var(--bg2);border-radius:10px;overflow:hidden}
+.faq-q{padding:14px 15px;font-size:14px;color:var(--white);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.faq-q:hover{background:var(--bg3)}
+.faq-i{color:var(--gold);font-size:16px;flex-shrink:0;transition:transform .3s}
+.faq-i.open{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 15px 13px;font-size:13px;color:var(--mid);line-height:1.8;border-top:1px solid var(--bg3)}
+.faq-a.open{display:block;padding-top:11px}
+
+.ulist{display:flex;flex-direction:column;gap:8px;margin-bottom:32px}
+.ustep{display:flex;align-items:flex-start;gap:12px;background:var(--bg2);border-radius:9px;padding:13px}
+.ucirc{width:26px;height:26px;border-radius:50%;border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--gold);flex-shrink:0;margin-top:2px}
+.ut{font-size:13px;color:var(--mid);line-height:1.7}
+.ut strong{color:var(--white)}
+
+.mem-card{background:rgba(184,146,90,.07);border:1px solid rgba(184,146,90,.22);border-radius:14px;padding:24px 18px;margin-bottom:36px}
+.mem-head{font-size:12px;letter-spacing:.1em;color:var(--gold);text-align:center;margin-bottom:20px}
+.mem-item{display:flex;gap:13px;margin-bottom:16px}
+.mem-item:last-child{margin-bottom:0}
+.mn{font-size:20px;font-weight:700;color:var(--gold);line-height:1;min-width:24px}
+.mt{font-size:13px;color:var(--white);font-weight:500;margin-bottom:3px}
+.md{font-size:12px;color:var(--dim);line-height:1.6}
+.mn.warn{color:var(--red)}
+
+.story{background:var(--bg2);border:1px solid var(--div);border-radius:12px;padding:22px 18px;margin-bottom:36px;position:relative;overflow:hidden}
+.story::before{content:"\201C";position:absolute;top:-14px;left:12px;font-size:90px;color:var(--gold);opacity:.05;line-height:1;pointer-events:none}
+.story p{font-size:14px;color:var(--mid);line-height:2;margin:0 0 10px;position:relative}
+.story p:last-child{margin:0}
+.story strong{color:var(--white)}
+.story .gold{color:var(--gold);font-weight:500}
+
+footer{padding:28px var(--pad);text-align:center;border-top:1px solid var(--div)}
+.fb{font-size:14px;color:var(--gold);letter-spacing:.18em;margin-bottom:5px}
+.fn2{font-size:11px;color:var(--dim)}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+
+<nav>
+  <div class="nav-brand">自然源溯 · 主播手册</div>
+  <ul class="nav-links">
+    <li><a href="#data">检测数据</a></li>
+    <li><a href="#logic">配方</a></li>
+    <li><a href="#star">明星成分</a></li>
+    <li><a href="#combo">搭配</a></li>
+    <li><a href="#scenes">场景</a></li>
+    <li><a href="#scripts">话术</a></li>
+    <li><a href="#push">逼单</a></li>
+    <li><a href="#faq">Q&amp;A</a></li>
+  </ul>
+</nav>
+
+<div class="hero">
+  <div class="eyebrow">主播培训手册 · 内部使用</div>
+  <h1>自然源溯<em>光甘草定</em><br>免洗光感面膜</h1>
+  <div class="hero-sub">自然源溯目前安全检测项目最全的一款产品</div>
+  <div class="gold-rule"></div>
+  <p class="hero-intro">
+    这款面膜有三个能立住的东西：<br>
+    <strong>一个是三重发酵体系——发酵精粹占比超过90%，成分表第一位不是水。</strong><br>
+    <strong>一个是两项国家发明专利——光甘草定提取工艺 + 松茸发酵工艺，都是天津尚美自己的技术。</strong><br>
+    <strong>一个是免洗剂型——省了一步洗脸，是懒人和熬夜党的刚需场景。</strong><br>
+    用过的姐妹反馈最集中的三个词：好用、透亮、膜布舒服。
+  </p>
+  <div class="result-grid">
+    <div class="rc"><div class="ri">🧬</div><div><div class="rt">三重发酵体系</div><div class="rs">效果：敷完软润不干巴，不是普通水膜</div></div></div>
+    <div class="rc"><div class="ri">📋</div><div><div class="rt">弹性蛋白酶抑制</div><div class="rs">效果：抗皱紧致有检测数据，不是嘴说</div></div></div>
+    <div class="rc"><div class="ri">🍄</div><div><div class="rt">专利松茸提取物</div><div class="rs">效果：抗氧化，熬夜暗沉能帮着提气色</div></div></div>
+    <div class="rc"><div class="ri">✨</div><div><div class="rt">光甘草定提亮</div><div class="rs">效果：暗沉发黄时提亮，不是变白</div></div></div>
+    <div class="rc" style="grid-column:1 / -1"><div class="ri">🧵</div><div><div class="rt">膜布六份安全认证</div><div class="rs">效果：婴儿级判定+人体斑贴0例不良反应，敏感肌孕期都敢用</div></div></div>
+  </div>
+  <div class="fb-row">
+    <div class="fb-chip">用户反馈：好用</div>
+    <div class="fb-chip">用户反馈：透亮</div>
+    <div class="fb-chip">用户反馈：膜布舒服</div>
+  </div>
+  <p style="font-size:12px;color:var(--dim)">↓ 先看检测数据，这是讲这款最有底气的地方</p>
+</div>
+
+<!-- 检测数据 -->
+<div class="sec" id="data">
+  <div class="sec-eye">Part 01 · 第三方检测报告</div>
+  <p class="sec-title">有数据<br>才有底气讲</p>
+  <p class="sec-desc">这款面膜是自然源溯目前安全检测项目最全的产品——微生物、重金属、农药残留、二甘醇、全项理化、功效检测六份报告齐全，抗皱紧致不是靠成分推演，是有实验数据支撑的。</p>
+
+  <div class="data-card">
+    <div class="data-eye">佛山欣研检验检测 · 弹性蛋白酶抑制率法</div>
+    <div class="data-title">体外抗皱、紧致功效试验</div>
+    <div class="data-src">检测方法：XYJC-SOP-CE-019 弹性蛋白酶抑制率法 · 委托单位：天津尚美化妆品有限公司</div>
+    <div class="data-bars">
+      <div class="db-row">
+        <div class="db-lbl">阳性对照</div>
+        <div class="db-bar-wrap"><div class="db-bar-fill" style="width:100%;background:#a9bcac"></div></div>
+        <div class="db-val" style="color:var(--mid)">79.167%</div>
+      </div>
+      <div class="db-row">
+        <div class="db-lbl">样品1%浓度</div>
+        <div class="db-bar-wrap"><div class="db-bar-fill" style="width:58%"></div></div>
+        <div class="db-val">45.833%<span class="db-sig">*</span></div>
+      </div>
+      <div class="db-row">
+        <div class="db-lbl">发酵滤液单测（75%浓度）</div>
+        <div class="db-bar-wrap"><div class="db-bar-fill" style="width:95%"></div></div>
+        <div class="db-val">显著抑制<span class="db-sig">*</span></div>
+      </div>
+    </div>
+    <div class="data-note">
+      * 与阴性对照相比具有显著性差异（p&lt;0.05）<br><br>
+      <strong>结论：</strong>样品浓度为1%时，弹性蛋白酶抑制率为45.833%，表明样品具有一定的抗皱、紧致功效；乳酸杆菌发酵产物在75%浓度下对弹性蛋白酶也有显著抑制作用（广东华轻质量检测）。<br><br>
+      <strong>注意：</strong>45.833%是样品1%浓度下的抑制率，79.167%是阳性对照组的数字，两个不是一回事，讲的时候别混着说，容易被较真的观众抓到问题。
+    </div>
+  </div>
+
+  <div class="data-mini-list">
+    <div class="dm-row"><div class="dm-l">松茸DPPH自由基清除率（天津中耀博研）</div><div class="dm-v">最高73%</div></div>
+    <div class="dm-row"><div class="dm-l">甜菜碱保湿·皮肤水分提升（文献支撑，p&lt;0.001）</div><div class="dm-v">+17.05%（2h）</div></div>
+    <div class="dm-row"><div class="dm-l">透明质酸钠保湿·皮肤水分变化率（30min/2h）</div><div class="dm-v">21.41%/16.96%</div></div>
+    <div class="dm-row"><div class="dm-l">光甘草定促纤维细胞增殖（10μmol/L，p&lt;0.05）</div><div class="dm-v">密度显著高于对照</div></div>
+    <div class="dm-row"><div class="dm-l">微生物 · 重金属 · 农药残留 · 二甘醇</div><div class="dm-v">全部合格/未检出</div></div>
+  </div>
+
+  <div class="data-card">
+    <div class="data-eye">膜布单独送检六份报告 · SGS / 广检集团 / 佛山欣研</div>
+    <div class="data-title">面膜布基材安全认证</div>
+    <div class="data-src">很多同价位免洗面膜不会单独送检布料，这是安全底牌里最扎实的一块</div>
+    <div class="data-mini-list" style="margin-bottom:0">
+      <div class="dm-row"><div class="dm-l">婴儿级判定（GB18401 A类）</div><div class="dm-v">通过</div></div>
+      <div class="dm-row"><div class="dm-l">人体皮肤斑贴（30人，0.5h/24h/48h）</div><div class="dm-v">0例不良反应</div></div>
+      <div class="dm-row"><div class="dm-l">细胞毒性（L-929细胞毒性试验）</div><div class="dm-v">1级·轻微（&gt;2级才判有毒）</div></div>
+      <div class="dm-row"><div class="dm-l">抗菌率（大肠杆菌/金葡菌/铜绿假单胞菌）</div><div class="dm-v">74%/90%/&gt;99%</div></div>
+      <div class="dm-row"><div class="dm-l">洗涤100次后抗菌评级（T/GDBX 056-2022）</div><div class="dm-v">AAAAA级</div></div>
+      <div class="dm-row"><div class="dm-l">重金属/1,4-二噁烷/荧光增白剂</div><div class="dm-v">全部未检出</div></div>
+    </div>
+    <div class="data-note" style="margin-top:12px">
+      <strong>讲解建议：</strong>这组数据的作用是"打消顾虑"，不是"制造焦虑"。不要说"别的面膜布都有重金属"，只需要说"我们这块布自己单独送检了六份报告，你可以自己去查"。检测机构是SGS（通标标准技术服务）、广检集团、佛山欣研，都是有CNAS/ilac-MRA国际互认资质的第三方机构，不是自己出的报告。
+    </div>
+  </div>
+
+  <div class="tip-card">
+    <div class="tip-icon">⚠️</div>
+    <div>
+      <div class="tip-title">这份报告在直播间怎么用</div>
+      <div class="tip-desc">不要只说"有检测报告"——说具体数据。"1%浓度下弹性蛋白酶抑制率45.833%，佛山欣研检测，与阴性对照有显著性差异"——这句话成分党粉丝听懂了会直接下单，不懂的粉丝听到数字也会感受到专业性。</div>
+      <div class="tip-line">话术：「这不是我说有效——是第三方实验室测出来的，报告在那里，数字不会骗人。」</div>
+    </div>
+  </div>
+  <div class="sec-end"></div>
+</div>
+
+<!-- 配方逻辑 -->
+<div class="sec" id="logic">
+  <div class="sec-eye">Part 02 · 配方逻辑</div>
+  <p class="sec-title">免洗面膜<br>为什么是这个配方</p>
+  <p class="sec-desc">免洗剂型的底层逻辑：发酵精粹占比超过90%，不靠传统乳化剂做出水感，敷完揭下不用再冲水。三重发酵打底，两项专利成分做核心功效，保湿基础体系兜底。</p>
+
+  <div class="step-wrap">
+
+    <div class="step">
+      <div class="snum">一</div>
+      <div class="sr">
+        <div class="stitle">三重发酵核心打底</div>
+        <div class="grasp"><div class="grasp-lbl">主播这样理解</div><p>三种不同来源的发酵产物叠加，不是单一发酵液兑水。发酵精粹占比超过90%，这是"不是普通水膜"这句话的配方依据，不是营销词。</p></div>
+        <div class="ilist">
+          <div class="ii"><div class="in">乳酸杆菌发酵产物 ← 成分表首位</div><div class="id">屏障修护+抗炎，发酵液打底渗透效率高于普通水</div></div>
+          <div class="ii"><div class="in">乳酸杆菌/大豆发酵产物滤液</div><div class="id">双元发酵，促胶原合成，弹性蛋白酶抑制率单独检测≥75%</div></div>
+          <div class="ii"><div class="in">酵母菌/大米发酵产物滤液</div><div class="id">第三重发酵，抗氧化活化，辅助提亮</div></div>
+        </div>
+        <div class="ftag"><span style="font-size:12px">🧬</span><div><div class="fl">三重发酵体系 · >90%发酵精粹</div><div class="fn">成分表第一位不是水</div></div></div>
+        <div class="warn-card" style="margin-top:10px;margin-bottom:0">
+          <div class="warn-icon">🚫</div>
+          <div>
+            <div class="warn-title">这句话不能讲</div>
+            <div class="warn-desc"><span class="no">"90%的自然产物含量，没有任何化学试剂，才能做到免洗"</span> → 绝对化用语，配方里实际有丁二醇、1,2-己二醇、对羟基苯乙酮等防腐体系，不是零添加。<span class="yes">改说：</span>"发酵精粹占比超过90%，不是靠传统乳化剂做出来的水感，所以敷完不用冲洗。"</div>
+          </div>
+        </div>
+        <div class="solves" style="margin-top:10px"><span class="st">✓ 渗透效率高</span><span class="st">✓ 免洗剂型基础</span></div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="snum">二</div>
+      <div class="sr">
+        <div class="stitle">光甘草定 + 松茸 · 双专利核心活性</div>
+        <div class="grasp"><div class="grasp-lbl">主播这样理解</div><p>这款最大的差异化不是发酵，是两项国家发明专利——光甘草定提取工艺、松茸发酵工艺，专利权人都是天津尚美，原料是自家工厂做的，不是外购现货。</p></div>
+        <div class="ilist">
+          <div class="ii"><div class="in">光甘草定（命名成分）</div><div class="id">促纤维细胞增殖有文献支撑，比熊果苷稳定、无毒性争议，成分党认可度高。<strong>只讲"提亮光泽感"，不讲"美白""亮度管理"——备案功效里没有美白这项</strong></div></div>
+          <div class="ii"><div class="in">松口蘑（松茸）提取物</div><div class="id">DPPH自由基清除率最高73%，体外弹性蛋白酶抑制有据，抗氧化+抗皱紧致</div></div>
+        </div>
+        <div class="warn-card" style="margin-top:10px;margin-bottom:0">
+          <div class="warn-icon">🚫</div>
+          <div>
+            <div class="warn-title">这句话不能讲</div>
+            <div class="warn-desc"><span class="no">"光甘草定是知名的植物美白方向成分/亮度管理"</span> → 超出备案功效范围。<span class="yes">改说：</span>"熬夜暗沉的时候用，能帮脸提一提光泽感"</div>
+          </div>
+        </div>
+        <div class="solves" style="margin-top:10px"><span class="st">✓ 两项国家发明专利</span><span class="st">✓ 自有原料不外购</span></div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="snum">三</div>
+      <div class="sr">
+        <div class="stitle">保湿基础体系 + 膜布材质</div>
+        <div class="grasp"><div class="grasp-lbl">主播这样理解</div><p>甜菜碱和透明质酸钠是保湿的第三方文献支撑点，白池花籽油补充油润感，配合膜布本身的六份安全检测报告，这是"水油同补+免洗+安全"的完整逻辑，不是单一噱头。</p></div>
+        <div class="ilist">
+          <div class="ii"><div class="in">甜菜碱 + 透明质酸钠</div><div class="id">甜菜碱保湿有第三方文献（p&lt;0.001），透明质酸钠30分钟/2小时皮肤水分变化率21.41%/16.96%，明显优于空白对照</div></div>
+          <div class="ii"><div class="in">白池花籽油 + 甘草酸二钾</div><div class="id">白池花籽油补充油润感、稳定氧化性好；甘草酸二钾辅助配方稳定</div></div>
+          <div class="ii"><div class="in">超细黏胶纤维膜布（100%）</div><div class="id">MSDS官方物质说明书注明pH5.5-7.8，不溶于水，无危险分类。涂布均匀度靠的是自家专利"面膜生产设备给上料装置"（ZL 2018 2 1170003.X），设备专利保证精华液上料均匀，布料不会局部厚薄不均。<strong>单独送检六份报告：婴儿级判定、人体斑贴0例不良反应、细胞毒性1级、三项抗菌合格、洗100次仍AAAAA级、重金属二噁烷荧光剂全部未检出</strong></div></div>
+        </div>
+        <div class="warn-card" style="margin-top:10px;margin-bottom:0">
+          <div class="warn-icon">🚫</div>
+          <div>
+            <div class="warn-title">这句话还是不能讲</div>
+            <div class="warn-desc"><span class="no">"日本大和纺织专利，供货宝洁花王资生堂"</span> → 这个供货大牌的说法没有依据，也别提任何品牌名字。<span class="yes">改说：</span>"这块布我们单独送检了六份报告，斑贴、抗菌、重金属都能查，用的是自家专利设备保证涂布均匀。"</div>
+          </div>
+        </div>
+        <div class="solves" style="margin-top:10px"><span class="st">✓ 水油同补有据</span><span class="st">✓ 膜布六份检测报告</span></div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="sum-card">
+    <div class="sl">一句话记住</div>
+    <div class="sm">三重发酵 · 双专利成分 · 检测证实抗皱紧致</div>
+    <div class="ss">发酵精粹>90% + 光甘草定/松茸双专利 + 六份第三方检测报告，自然源溯目前数据背书最完整的一款</div>
+  </div>
+</div>
+
+<!-- 明星成分 -->
+<div class="sec" id="star">
+  <div class="sec-eye">Part 03 · 明星成分</div>
+  <p class="sec-title">四个成分<br>单独拎出来讲</p>
+
+  <div class="star-grid">
+    <div class="sg">
+      <div class="sg-tag">命名成分</div>
+      <div>
+        <div class="sg-name">光甘草定</div>
+        <div class="sg-desc">比熊果苷稳定、没有毒性争议，是成分党认可度最高的提亮成分之一。天津尚美持有光甘草定高纯度提取国家发明专利（ZL 2013 1 0327397.0），原料是自家工厂自己做的，不是外购现货。促纤维细胞增殖有文献支撑（p&lt;0.05）。</div>
+        <div class="sg-talk">直播间：「这款的命名成分——光甘草定，熬夜暗沉的时候用，能帮脸提一提光泽感。不是靠嘴说，天津尚美自己有这个成分的国家发明专利，原料是自己做的。」</div>
+      </div>
+    </div>
+    <div class="sg">
+      <div class="sg-tag">专利发酵</div>
+      <div>
+        <div class="sg-name">松口蘑（松茸）提取物</div>
+        <div class="sg-desc">松茸菌丝体发酵工艺持有国家发明专利（ZL 2022 1 0378723.X），2023年授权，是市场上绝大多数使用松茸原料的品牌无法复制的核心壁垒。DPPH自由基清除率最高73%，浓度依赖性明显。</div>
+        <div class="sg-talk">直播间：「松茸提取物，国家发明专利的发酵工艺，不是随便买来的松茸粉。抗氧化数据实打实测过，最高清除率73%。」</div>
+      </div>
+    </div>
+    <div class="sg">
+      <div class="sg-tag">配方底盘</div>
+      <div>
+        <div class="sg-name">三重发酵体系</div>
+        <div class="sg-desc">乳酸杆菌发酵产物排成分表首位，加上乳酸杆菌/大豆发酵产物滤液、酵母菌/大米发酵产物滤液，三种不同来源叠加，发酵精粹占比超过90%。这是免洗剂型能成立的配方基础，不是单纯的营销概念。</div>
+        <div class="sg-talk">直播间：「这不是拿水兑出来的面膜，发酵精粹占比超过90%，成分表第一位不是水，敷完是软软润润的精华感。」</div>
+      </div>
+    </div>
+    <div class="sg">
+      <div class="sg-tag">剂型逻辑</div>
+      <div>
+        <div class="sg-name">免洗设计</div>
+        <div class="sg-desc">高浓度发酵精粹做水润底盘，不需要靠传统乳化剂逻辑做出水感，所以揭下来轻拍吸收就可以，不用再冲水。晚上犯懒、熬夜完不想走复杂护肤流程的场景刚需。</div>
+        <div class="sg-talk">直播间：「晚上累了，敷一片，揭下来轻拍吸收就行，不用再去洗脸——这就是免洗面膜存在的意义。」</div>
+      </div>
+    </div>
+  </div>
+  <div class="sec-end"></div>
+</div>
+
+<!-- 搭配组合 -->
+<div class="sec" id="combo">
+  <div class="sec-eye">Part 04 · 搭配组合</div>
+  <p class="sec-title">怎么搭<br>更好卖</p>
+  <p class="sec-desc">面膜是护肤流程里的加强步骤，说清楚搭配逻辑，比单卖一片转化率更高。</p>
+
+  <div class="combo-cards">
+    <div class="combo">
+      <div class="combo-title">🌙 基础晚间套（最好卖）</div>
+      <div class="combo-steps">
+        <div class="combo-step"><div class="cs-num">第1步</div><div>洁面后直接敷面膜——发酵精粹15-20分钟充分接触</div></div>
+        <div class="combo-step"><div class="cs-num">第2步</div><div>揭下轻拍吸收，不用冲水，直接收尾</div></div>
+      </div>
+      <div class="combo-why">最简单的用法，也是懒人党、熬夜党最容易接受的场景——省了洗脸这一步。</div>
+    </div>
+
+    <div class="combo">
+      <div class="combo-title">✨ 妆前急救套</div>
+      <div class="combo-steps">
+        <div class="combo-step"><div class="cs-num">第1步</div><div>上妆前敷5-10分钟——快速补充油润感</div></div>
+        <div class="combo-step"><div class="cs-num">第2步</div><div>揭下轻拍吸收，直接上妆，底妆更服帖不卡粉</div></div>
+      </div>
+      <div class="combo-why">卡粉的核心原因是底层缺水缺油，妆前急救是这款转化率很高的一个场景。</div>
+    </div>
+
+    <div class="combo">
+      <div class="combo-title">💆 自然源溯全系搭配</div>
+      <div class="combo-steps">
+        <div class="combo-step"><div class="cs-num">日常</div><div>自然源溯油霜——日常保湿修护</div></div>
+        <div class="combo-step"><div class="cs-num">加强</div><div>光甘草定免洗面膜——每周2-3次加强抗皱紧致</div></div>
+      </div>
+      <div class="combo-why">油霜管日常，面膜管加强，两者都是天津尚美同一套发酵体系出来的，成分逻辑是连贯的。</div>
+    </div>
+  </div>
+
+  <div class="grasp" style="margin-bottom:8px">
+    <div class="grasp-lbl">连带话术</div>
+    <p>「日常用油霜打底，一周两三次用这款面膜加强抗皱紧致，两者都是同一套发酵体系做出来的，搭配着用比单用效果更连贯。」</p>
+  </div>
+  <div class="sec-end"></div>
+</div>
+
+<!-- 销售场景 -->
+<div class="sec" id="scenes">
+  <div class="sec-eye">Part 05 · 销售场景</div>
+  <p class="sec-title">什么人<br>最需要这款</p>
+
+  <div class="scene-cards">
+
+    <div class="scene-card">
+      <div class="sch" onclick="toggleScene(this)">
+        <div class="sem">🌙</div>
+        <div><div class="sct">熬夜暗沉 · 没精神 · 气色差</div><div class="scs">弹幕：「脸暗」「没精神」「熬夜脸」时用</div></div>
+        <div class="stog">+</div>
+      </div>
+      <div class="scb">
+        <div class="dsrc">主力场景 · 光甘草定+松茸双数据支撑</div>
+        <div class="drows">
+          <div class="dr"><div class="dl">松茸DPPH清除率</div><div class="dn">最高73%</div></div>
+          <div class="dr"><div class="dl">光甘草定</div><div class="dn">促纤维细胞增殖有据</div></div>
+        </div>
+        <div class="sscr">
+          <div class="ssd">「熬夜脸、暗脸垮脸，今天就靠它——光甘草定加三重发酵抗氧化，松茸DPPH自由基清除率最高73%，敷完看起来更透亮更有精神。这不是变白，是提一提光泽感。」</div>
+          <div class="sst">话术：「不是变白，是把熬夜的状态提回来」</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scene-card">
+      <div class="sch" onclick="toggleScene(this)">
+        <div class="sem">🍚</div>
+        <div><div class="sct">卡粉起皮 · 换季干燥</div><div class="scs">弹幕：「卡粉」「脱皮」「换季干」时用</div></div>
+        <div class="stog">+</div>
+      </div>
+      <div class="scb">
+        <div class="dsrc">水油同补场景</div>
+        <div class="drows">
+          <div class="dr"><div class="dl">甜菜碱保湿</div><div class="dn">+17.05%（30min）</div></div>
+          <div class="dr"><div class="dl">配方逻辑</div><div class="dn">水油同补，非单纯补水</div></div>
+        </div>
+        <div class="sscr">
+          <div class="ssd">「很多面膜刚敷完很水，过一会儿又干，这款是水油同补，揭下来是脸更润更软，不是表面湿一下。上妆前敷一片，底妆更服帖不容易卡粉。」</div>
+          <div class="sst">话术：「水油同补，不是只补水」</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scene-card">
+      <div class="sch" onclick="toggleScene(this)">
+        <div class="sem">✦</div>
+        <div><div class="sct">干纹初老 · 皮肤松弛</div><div class="scs">弹幕：「细纹」「没弹性」「紧致吗」时用</div></div>
+        <div class="stog">+</div>
+      </div>
+      <div class="scb">
+        <div class="dsrc">数据最有说服力场景</div>
+        <div class="drows">
+          <div class="dr"><div class="dl">弹性蛋白酶抑制率</div><div class="dn">45.833% · p&lt;0.05</div></div>
+          <div class="dr"><div class="dl">发酵滤液单测</div><div class="dn">≥75%</div></div>
+        </div>
+        <div class="sscr">
+          <div class="ssd">「抗皱紧致这款不是靠嘴说，佛山欣研检测，1%浓度下弹性蛋白酶抑制率45.833%，跟阴性对照有显著性差异。脸上有干纹、细纹、皮肤没弹性感的，可以当日常抗初老面膜用。」</div>
+          <div class="sst">话术：「数据在那里，不是我说有效就有效」</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scene-card">
+      <div class="sch" onclick="toggleScene(this)">
+        <div class="sem">🧬</div>
+        <div><div class="sct">成分党 · 发酵护肤爱好者</div><div class="scs">弹幕：「看成分」「是不是水做的」「含量多少」时用</div></div>
+        <div class="stog">+</div>
+      </div>
+      <div class="scb">
+        <div class="dsrc">成分党精准场景</div>
+        <div class="drows">
+          <div class="dr"><div class="dl">发酵精粹占比</div><div class="dn">>90%</div></div>
+          <div class="dr"><div class="dl">专利成分</div><div class="dn">光甘草定+松茸 两项国家发明专利</div></div>
+        </div>
+        <div class="sscr">
+          <div class="ssd">「成分党来看——三重发酵体系，乳酸杆菌发酵产物排第一，发酵精粹占比超过90%，成分表第一位不是水。加上光甘草定和松茸两项国家发明专利，都是天津尚美自己的技术，不是外购现货。」</div>
+          <div class="sst">话术：「成分党看成分表，这款经得起查」</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scene-card">
+      <div class="sch" onclick="toggleScene(this)">
+        <div class="sem">🕐</div>
+        <div><div class="sct">图省事 · 懒人护肤党</div><div class="scs">弹幕：「要洗吗」「麻烦吗」「适合懒人吗」时用</div></div>
+        <div class="stog">+</div>
+      </div>
+      <div class="scb">
+        <div class="dsrc">免洗剂型场景</div>
+        <div class="drows">
+          <div class="dr"><div class="dl">使用步骤</div><div class="dn">敷15-20分钟即可</div></div>
+          <div class="dr"><div class="dl">后续处理</div><div class="dn">轻拍吸收，不用冲水</div></div>
+        </div>
+        <div class="sscr">
+          <div class="ssd">「晚上累了不想走复杂流程，敷一片，揭下来轻拍到吸收就行，不用再去洗脸。这不是偷懒，是发酵精粹占比够高，不靠传统乳化剂做出来的水感，才能做到免洗。」</div>
+          <div class="sst">话术：「懒人护肤，也能护对地方」</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scene-card">
+      <div class="sch" onclick="toggleScene(this)">
+        <div class="sem">🛡</div>
+        <div><div class="sct">怕过敏 · 孕期哺乳期谨慎党</div><div class="scs">弹幕：「敏感肌能用吗」「孕期能用吗」「怕过敏」时用</div></div>
+        <div class="stog">+</div>
+      </div>
+      <div class="scb">
+        <div class="dsrc">安全底牌场景 · 打消顾虑不是制造焦虑</div>
+        <div class="drows">
+          <div class="dr"><div class="dl">人体皮肤斑贴（30人）</div><div class="dn">0例不良反应</div></div>
+          <div class="dr"><div class="dl">细胞毒性等级</div><div class="dn">1级·轻微</div></div>
+        </div>
+        <div class="sscr">
+          <div class="ssd">「这块面膜布我们单独送检了六份报告——婴儿级判定、人体斑贴30人0例不良反应、细胞毒性1级轻微，重金属、二噁烷、荧光增白剂全部未检出。敏感肌平时挑面膜谨慎的姐妹，这个安全等级是够的；孕期哺乳期建议先咨询医生，我们不做医疗承诺，但基布的安全数据是真实可查的。」</div>
+          <div class="sst">话术：「打消顾虑，不是制造焦虑——报告在那里，自己可以去查」</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- 话术 -->
+<div class="sec" id="scripts">
+  <div class="sec-eye">Part 06 · 直播话术</div>
+  <p class="sec-title">四个角度<br>怎么讲</p>
+  <p style="font-size:13px;color:var(--dim);margin-bottom:22px">找到痛点 → 说原因 → 说这款怎么解决</p>
+
+  <div class="script-cards">
+
+    <div class="script-card">
+      <div class="scrh" onclick="toggleScript(this)">
+        <div class="scrhl"><div class="scrn">01</div><div><div class="scrht">开场：用检测数据建立信任</div><div class="scrhs">这款最有底气的讲法</div></div></div>
+        <div class="tog">+</div>
+      </div>
+      <div class="scrb"><div class="scrbox">
+        今天这款我想先讲一件事，再讲成分。<br><br>
+        这款做了体外功效检测——佛山欣研，方法是弹性蛋白酶抑制率法。结果是：1%浓度下弹性蛋白酶抑制率45.833%，跟阴性对照有显著性差异。<br><br>
+        这意味着什么？弹性蛋白酶会降解胶原蛋白，抑制它的活性，就是在延缓皮肤松弛和皱纹的形成速度。<br><br>
+        <strong>数字在那里，不是我说有效就有效。先看数据，再看成分，再决定要不要买——这才是正确的顺序。</strong>
+      </div></div>
+    </div>
+
+    <div class="script-card">
+      <div class="scrh" onclick="toggleScript(this)">
+        <div class="scrhl"><div class="scrn">02</div><div><div class="scrht">光甘草定：提亮不是美白</div><div class="scrhs">最容易讲错的一个成分 · 一定要讲对</div></div></div>
+        <div class="tog">+</div>
+      </div>
+      <div class="scrb"><div class="scrbox">
+        光甘草定是这款的命名成分，很多人一听就会联想到"美白"，这里要讲清楚：<strong>这款的备案功效是保湿、抗皱、紧致，没有美白这一项。</strong><br><br>
+        光甘草定真正的作用是帮助熬夜暗沉、气色差的皮肤状态提一提光泽感，促纤维细胞增殖有文献支撑。它比熊果苷更稳定、没有毒性争议，这是它在成分党圈子里认可度高的原因。<br><br>
+        <strong>提亮光泽感和美白是两回事，讲的时候别混着说——这是这款配方本身没问题，但最容易讲错的一个点。</strong>
+      </div></div>
+    </div>
+
+    <div class="script-card">
+      <div class="scrh" onclick="toggleScript(this)">
+        <div class="scrhl"><div class="scrn">03</div><div><div class="scrht">免洗面膜和普通面膜有什么区别</div><div class="scrhs">剂型教育 · 弹幕高频问</div></div></div>
+        <div class="tog">+</div>
+      </div>
+      <div class="scrb"><div class="scrbox">
+        普通水膜大多是水做基底，敷完一会儿就干，因为水分挥发得快，没有留存感。<br><br>
+        这款不一样，发酵精粹占比超过90%，成分表第一位不是水，是靠三重发酵体系做出来的水润底盘，不需要靠传统乳化剂逻辑硬做出水感。<br><br>
+        <strong>正因为发酵精粹浓度够高，揭下来才是软软润润的精华感，也正因为这样，才不需要再冲水——免洗不是省步骤，是配方浓度够了才能做到。</strong>
+      </div></div>
+    </div>
+
+    <div class="script-card">
+      <div class="scrh" onclick="toggleScript(this)">
+        <div class="scrhl"><div class="scrn">04</div><div><div class="scrht">两项专利凭什么值这个价</div><div class="scrhs">稀缺性话题 · 建立溢价感</div></div></div>
+        <div class="tog">+</div>
+      </div>
+      <div class="scrb"><div class="scrbox">
+        光甘草定提取工艺、松茸发酵工艺，这两项都是国家发明专利，专利权人都是天津尚美——不是随便买来的原料，是自己工厂研发出来的技术。<br><br>
+        松茸在食材领域是顶级食材，护肤原料成本同样不低，愿意用专利工艺自己做原料的品牌，已经在成分选择上做了取舍。<br><br>
+        <strong>两项国家发明专利放在一款面膜里，这是市场上绝大多数用同类原料的品牌无法复制的核心壁垒。</strong>
+      </div></div>
+    </div>
+
+    <div class="script-card">
+      <div class="scrh" onclick="toggleScript(this)">
+        <div class="scrhl"><div class="scrn">05</div><div><div class="scrht">面膜布的安全认证怎么讲</div><div class="scrhs">打消顾虑，不是制造焦虑</div></div></div>
+        <div class="tog">+</div>
+      </div>
+      <div class="scrb"><div class="scrbox">
+        今天讲的这片面膜，我先不说功效，先说一个数据——这块面膜布，我们单独送去做了斑贴测试、重金属测试、细胞毒性测试，一共六份第三方报告，敏感肌、孕期姐妹可以先把这块放心。<br><br>
+        具体来说：婴儿级判定通过、人体斑贴30人0例不良反应、细胞毒性仅1级轻微（超过2级才算有细胞毒性）、抗菌率大肠杆菌74%/金葡菌90%/铜绿假单胞菌超99%，反复水洗100次抗菌率还能保持AAAAA级。<br><br>
+        <strong>这组数据的作用是打消顾虑，不是制造焦虑——不用说"别的面膜布都有问题"，只需要说"我们这块布自己送检了六份报告，你可以自己去查"。</strong>
+      </div></div>
+    </div>
+
+  </div>
+</div>
+
+<!-- 品牌故事 -->
+<div class="sec">
+  <div class="sec-eye">Part 07 · 品牌故事</div>
+  <p class="sec-title">建立信任<br>讲完产品再讲这段</p>
+  <div class="story">
+    <p>自然源溯的品牌理念只有一句话：<strong>让东西被看见——展示做了什么，而不是谁做的。</strong></p>
+    <p>做检测、拿专利、把发酵浓度做到90%以上——每一个决定背后都有成本。品牌选择把这些成本放在配方和检测数据上，而不是包装和营销话术上。</p>
+    <p>生产企业天津尚美化妆品有限公司，两项国家发明专利、六份第三方检测报告，都是自己工厂的技术和数据，不是贴牌拼凑出来的产品。</p>
+    <p class="gold">用过的姐妹反馈最多的三个词——好用、透亮、膜布舒服，这是最朴素也最真实的验证。</p>
+  </div>
+  <div class="sec-end"></div>
+</div>
+
+<!-- 逼单 -->
+<div class="sec" id="push">
+  <div class="sec-eye">Part 08 · 逼单话术</div>
+  <p class="sec-title">临门一脚<br>怎么说</p>
+  <p style="font-size:13px;color:var(--dim);margin-bottom:18px">根据弹幕情况选场景，接通用话术收单。</p>
+
+  <div class="psc"><div class="pscl">🌙 熬夜暗沉需求的姐妹</div><p>佛山欣研检测弹性蛋白酶抑制率45.833%，p&lt;0.05统计学显著——抗皱有数据，不是靠嘴说。<strong>今天直播间价格，喜欢的姐妹别犹豫。</strong></p></div>
+  <div class="psc"><div class="pscl">🍚 卡粉起皮/换季干燥的姐妹</div><p>水油同补配方逻辑，甜菜碱保湿有第三方文献验证，妆前敷一片底妆更服帖。<strong>换季这段时间正是用它的时候。</strong></p></div>
+  <div class="psc"><div class="pscl">🧬 成分党/追求发酵护肤的姐妹</div><p>三重发酵占比超90% + 光甘草定/松茸双国家发明专利，原料成本在那里，工厂直供没有中间溢价。<strong>同等配方逻辑的产品要贵不少。</strong></p></div>
+  <div class="psc"><div class="pscl">🕐 图省事/懒人护肤的姐妹</div><p>免洗剂型，敷完轻拍吸收不用洗脸，晚上累了也能坚持护肤。<strong>今天直播间数量有限，喜欢就直接拿。</strong></p></div>
+  <div class="psc"><div class="pscl">🛡 怕过敏/孕期谨慎的姐妹</div><p>面膜布单独送检六份报告，人体斑贴30人0例不良反应，细胞毒性仅1级轻微。<strong>安全底牌是实打实的，顾虑可以打消。</strong></p></div>
+
+  <div class="hbc" style="margin-top:18px">
+    <div class="hbcl">价值锚定</div>
+    <p>光甘草定专利提取工艺 + 松茸专利发酵工艺 + 三重发酵体系 + 第三方检测数据，任何一个单独拎出来都是溢价成分。<strong>今天直播间价格，划算不少。</strong></p>
+  </div>
+  <div class="hbc">
+    <div class="hbcl">工厂直供背书</div>
+    <p>天津尚美化妆品有限公司生产，两项国家发明专利都是自有技术，没有中间商。<strong>成分贵在专利和研发，不贵在品牌溢价。</strong></p>
+  </div>
+  <div class="hbc">
+    <div class="hbcl">真实口碑</div>
+    <p>已经有很多姐妹回购，用完反馈最集中的就是三个词——好用、透亮、膜布舒服。<strong>这是真实用户反馈，不是我一个人说好。</strong></p>
+  </div>
+  <div class="hbc">
+    <div class="hbcl">临门收单</div>
+    <p>想提亮的、想抗皱紧致的、卡粉起皮的、图省事的——这款都能覆盖，而且有数据支撑。<strong>今天直播间下单，点击下方购物车。</strong></p>
+  </div>
+  <div class="sec-end"></div>
+</div>
+
+<!-- FAQ -->
+<div class="sec" id="faq">
+  <div class="sec-eye">Part 09 · 常见问题</div>
+  <p class="sec-title">用户问了<br>怎么答</p>
+
+  <div class="faq-list">
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>这个能美白吗？</span><span class="faq-i">+</span></div>
+      <div class="faq-a">这款主打的是保湿、抗皱、紧致，不是美白方向的产品，光甘草定的作用是帮暗沉、疲惫的皮肤状态提一提光泽感，想要提亮气色可以，别指望它当美白产品用。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>真的能调节皮肤菌群吗？</span><span class="faq-i">+</span></div>
+      <div class="faq-a">这款是发酵体系配方，对皮肤状态比较友好，但具体的菌群调节数据我们还在核实，现在先不把这个当卖点讲，等数据核实清楚了会再跟大家更新。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>为什么感觉比普通面膜更润？</span><span class="faq-i">+</span></div>
+      <div class="faq-a">因为发酵精粹占比超过90%，而且是水油同补的配方逻辑，不是单纯补水，甜菜碱保湿也有第三方文献支撑。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>面膜布是什么材质，是进口的吗？</span><span class="faq-i">+</span></div>
+      <div class="faq-a">膜布材质是超细黏胶纤维（100%），涂布均匀靠的是自家专利"面膜生产设备给上料装置"（ZL 2018 2 1170003.X），保证精华液上料均匀。这块布单独送检了六份报告——婴儿级判定、人体斑贴0例不良反应、抗菌、重金属二噁烷荧光剂全部未检出，安全性是有报告撑着的。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>面膜布是不是很薄，一撕就破？</span><span class="faq-i">+</span></div>
+      <div class="faq-a">布料摸起来薄但韧性够，因为上料设备是有专利的（ZL 2018 2 1170003.X），精华液敷得均匀，布料不会出现局部厚薄不均导致的脆弱点。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>光甘草定是不是刷酸类的东西，会不会刺激泛红？</span><span class="faq-i">+</span></div>
+      <div class="faq-a">不是。光甘草定和果酸、水杨酸这类刷酸成分机理完全不同，它不作用于角质层剥脱，而是促进皮肤成纤维细胞增殖来辅助紧致。整片面膜也做过人体皮肤斑贴试验，30人测试下来0例不良反应。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>免洗糊在脸上一整天，是不是很闷、容易长痘？</span><span class="faq-i">+</span></div>
+      <div class="faq-a">"免洗"指的是揭下来之后不用再用清水冲，不是要一直贴在脸上。正确用法还是敷15到20分钟就揭掉，跟"糊一整天"是两回事。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>这么多认证是不是自卖自夸？</span><span class="faq-i">+</span></div>
+      <div class="faq-a">这些检测都不是自己出的报告，是第三方机构做的——SGS（通标标准技术服务）、广检集团、佛山欣研，都有CNAS/ilac-MRA国际互认资质，报告编号和检测方法都能对应查证，不是自定义的标准。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>光甘草定含量是不是很少？</span><span class="faq-i">+</span></div>
+      <div class="faq-a">光甘草定是配方里精控用量的核心成分，用量是按有效浓度配的，不是越多越好，具体比例属于配方保密信息不方便公开。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>敏感肌/精油过敏体质能用吗？</span><span class="faq-i">+</span></div>
+      <div class="faq-a">配方里含有迷迭香叶油和白花春黄菊花油，是香气来源，也有一定抗氧化辅助作用，但对香料过敏体质有潜在刺激风险，建议先在耳后或手臂内侧测试，确认无异常再全脸使用。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>孕期哺乳期能用吗？</span><span class="faq-i">+</span></div>
+      <div class="faq-a">本品没有做孕妇专项功效评估，但基布已经通过婴儿级判定和人体斑贴测试；建议先咨询医生，安全性方面的检测是通过的，但不做医疗承诺。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>为什么免洗，不用冲水真的可以吗？</span><span class="faq-i">+</span></div>
+      <div class="faq-a">因为发酵精粹占比够高，不是靠传统乳化剂逻辑硬做出的水感，揭下来是精华留在脸上的状态，轻拍吸收就可以，不需要再冲水。</div>
+    </div>
+  </div>
+</div>
+
+<!-- 使用示范 -->
+<div class="sec">
+  <div class="sec-eye">Part 10 · 使用示范</div>
+  <p class="sec-title">标准用法<br>直播里演示讲</p>
+  <div class="ulist">
+    <div class="ustep"><div class="ucirc">①</div><div class="ut"><strong>洁面后取出面膜</strong>——展开贴合面部轮廓，注意鼻翼、下巴贴合</div></div>
+    <div class="ustep"><div class="ucirc">②</div><div class="ut"><strong>敷15-20分钟</strong>——发酵精粹和光甘草定、松茸活性成分充分接触肌肤</div></div>
+    <div class="ustep"><div class="ucirc">③</div><div class="ut"><strong>揭下面膜</strong>——轻轻从边缘揭起，避免拉扯</div></div>
+    <div class="ustep"><div class="ucirc">④</div><div class="ut"><strong>轻拍至吸收</strong>——不用冲水，脸上剩余精华轻拍到完全吸收</div></div>
+    <div class="ustep"><div class="ucirc">⑤</div><div class="ut"><strong>日常护肤收尾</strong>——想加强修护可以叠加自然源溯油霜，锁住水油同补的效果</div></div>
+  </div>
+</div>
+
+<!-- 记忆卡 -->
+<div class="sec" style="padding:36px var(--pad) 0">
+  <div class="sec-eye">进直播间前</div>
+  <p class="sec-title">记住这三件事</p>
+  <div class="mem-card">
+    <div class="mem-head">进直播间前最后看一遍 · 三句话讲完全场</div>
+    <div class="mem-item">
+      <div class="mn">1</div>
+      <div>
+        <div class="mt">有数据，别虚</div>
+        <div class="md">一句话：「抗皱紧致这块，第三方检测机构测出来的，不是我自己说的。」<br>被质疑就甩这句，先立住"有检测、不是瞎吹"这个态度；弹幕追问具体数字，再报"弹性蛋白酶抑制率45.833%"（这个数值是测抗皱效果的，数值越高说明抑制皮肤老化的酶活性越强）——先讲态度、再讲数字，别一上来就甩数字，听着像背课文。</div>
+      </div>
+    </div>
+    <div class="mem-item">
+      <div class="mn">2</div>
+      <div>
+        <div class="mt">两个成分，两句就够</div>
+        <div class="md">「光甘草定，专利提取，提亮不是美白。」<br>「松茸，专利发酵，抗氧化有数据。」<br>都是自家工厂的专利，不是买来的原料——这两句是溢价感的来源，别的都是加分项。</div>
+      </div>
+    </div>
+    <div class="mem-item">
+      <div class="mn warn">⚠</div>
+      <div>
+        <div class="mt">一条红线：别说"美白"</div>
+        <div class="md">只有这一条必须记住——光甘草定讲"提亮"，不讲"美白"。其他没把握的（菌群、膜布供货商、"零添加"）不确定就别提，不会扣分，讲错了才扣分。</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="fb">自然源溯</div>
+  <div class="fn2">内部培训资料 · 请勿外传</div>
+</footer>
+
+<script>
+window.addEventListener('scroll',()=>{
+  const p=window.scrollY/(document.documentElement.scrollHeight-window.innerHeight)*100;
+  document.getElementById('prog').style.width=p+'%';
+});
+function toggleScene(h){
+  const b=h.nextElementSibling,t=h.querySelector('.stog'),o=b.classList.contains('open');
+  document.querySelectorAll('.scb').forEach(x=>x.classList.remove('open'));
+  document.querySelectorAll('.stog').forEach(x=>x.classList.remove('open'));
+  if(!o){b.classList.add('open');t.classList.add('open');}
+}
+function toggleScript(h){
+  const b=h.nextElementSibling,t=h.querySelector('.tog'),o=b.classList.contains('open');
+  document.querySelectorAll('.scrb').forEach(x=>x.classList.remove('open'));
+  document.querySelectorAll('.tog').forEach(x=>x.classList.remove('open'));
+  if(!o){b.classList.add('open');t.classList.add('open');}
+}
+function toggleFaq(q){
+  const a=q.nextElementSibling,i=q.querySelector('.faq-i'),o=a.classList.contains('open');
+  document.querySelectorAll('.faq-a').forEach(x=>x.classList.remove('open'));
+  document.querySelectorAll('.faq-i').forEach(x=>x.classList.remove('open'));
+  if(!o){a.classList.add('open');i.classList.add('open');}
+}
+</script>
+</body>
+</html>
